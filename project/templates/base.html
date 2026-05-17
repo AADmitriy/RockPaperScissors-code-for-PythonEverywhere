@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock, Paper, Scissors</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+</head>
+<body>
+    <div class="gameContainer">
+    <div id="roundResult">
+      <div class="resultTitles">
+        <h1 id="resultMainTitle">Draw!</h1>
+        <h3 id="resultSubTitle">Rock beats Rock</h3>
+      </div>
+      <div class="resultChoices">
+        <div class="choosenLeftHand"><img src="{{ url_for('static', filename='images/hands_rock.jpg')}}"/></div>
+        <div class="choosenRightHand"><img src="{{ url_for('static', filename='images/hands_rock.jpg')}}"/></div>
+      </div>
+    </div>
+    <div id="roundAnimation">
+      <div class="leftHand"><img src="{{ url_for('static', filename='images/hands_rock.jpg')}}"/></div>
+      <div class="rightHand"><img src="{{ url_for('static', filename='images/hands_rock.jpg')}}"/></div>
+    </div>
+    <div id="choicesMenu">
+        <h1>Choose:</h1>
+        <div class="choisesButtons">
+          <div id="rockBtn">
+            <img src="{{ url_for('static', filename='images/hands_rock.jpg')}}"/>
+            <h2>Rock</h2>
+          </div>
+          <div id="paperBtn">
+            <img src="{{ url_for('static', filename='images/hands_paper.jpg')}}"/>
+            <h2>Paper</h2>
+          </div>
+          <div id="scissorsBtn">
+            <img src="{{ url_for('static', filename='images/hands_scissors.jpg')}}"/>
+            <h2>Scissors</h2>
+          </div>
+        </div>
+    </div>
+    </div>
+    <div class="scoreTable">
+        <button id="resetBtn">Reset Score</button>
+        <div>Won = <span id="wonScore">0</span></div>
+        <div>|</div>
+        <div>Draw = <span id="drawScore">0</span></div>
+        <div>|</div>
+        <div>Lost = <span id="lostScore">0</span></div>
+    </div>
+    <script src="{{ url_for('static', filename='js/processGame.js')}}"></script>
+</body>
+</html>
